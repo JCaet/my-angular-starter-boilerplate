@@ -60,6 +60,8 @@ Commits should follow structured specifications (e.g. `feat: added auth widget`)
 2. Release Please opens a Release PR that bumps the version in `package.json` and updates `CHANGELOG.md`.
 3. Merging that PR creates the GitHub Release and git tag automatically.
 
+> **Note:** This boilerplate intentionally stops at tagging + changelog — it does **not** publish an npm package or deploy a Docker image. Downstream publish/deploy jobs are left to the consumer of this template, since target registries, environments, and credentials are project-specific. If you need one, add a second job in `release.yml` with `needs: release-please` and gate it on `if: ${{ needs.release-please.outputs.release_created }}`.
+
 ## Containerization & Deployment
 
 To launch a standard dev environment using Hot Module Replacement (HMR) within Docker:
