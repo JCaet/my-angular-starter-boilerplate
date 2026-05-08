@@ -1,5 +1,5 @@
 # Stage 1: Build Phase
-FROM node:24-alpine AS build
+FROM node:26-alpine AS build
 
 RUN corepack enable
 
