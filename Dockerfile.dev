@@ -1,4 +1,4 @@
-FROM node:24-alpine
+FROM node:26-alpine
 
 # Use corepack to enable consistent Yarn execution
 RUN corepack enable
